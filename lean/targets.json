@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-190343-63FA-SquaresAdditiveComplementNormalizedLiminfExceedsOne",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f19fe0a4ebc06843c3ec278235d95450d99f1b69fecb72e672db206396aae2e6",
+      "source": {
+        "revision": "df9bfa5a2e675a06cfc1c4bb0ed0378b5eaf8cc2",
+        "path": "README.md",
+        "sha256": "77167381bdbb58b8add5812902eca8f8af3734e3dd262eb5ea461289762a3a78",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 134, opening paragraph, the strict limit inferior question following the minimum limit superior question. The definition of the complement begins near the bottom of printed page 133.",
+        "prior_credit": "Leo Moser gave an affirmative answer in 1965. Javier Cilleruelo and Laurent Habsieger established a stronger lower bound, also obtained by R. Balasubramanian and D. S. Ramana. Ramana reports the finite-cover estimate with zero allowed as a square base."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every additive complement $A$ of the nonnegative squares, with coverage as specified below, the normalized counting function satisfies\n\n$$\\liminf_{N\\to\\infty}\\frac{\\lvert A\\cap\\{1,\\ldots,N\\}\\rvert}{\\sqrt N}>1.$$",
+          "title": "Strict normalized limit inferior bound for additive complements of the squares",
+          "value": "Formalizing this question makes the coverage hypothesis and the strict asymptotic lower bound explicit for additive complements of the squares."
+        },
+        "zh": {
+          "statement": "对满足下列覆盖条件的每个非负整数平方数的加法补集 $A$，其归一化计数函数满足\n\n$$\\liminf_{N\\to\\infty}\\frac{\\lvert A\\cap\\{1,\\ldots,N\\}\\rvert}{\\sqrt N}>1.$$",
+          "title": "平方数加法补集的归一化计数下极限严格大于一",
+          "value": "形式化这项提问可以精确表述平方数加法补集的覆盖条件及其归一化计数的严格渐近下界。"
+        }
+      }
+    }
+  }
 }
